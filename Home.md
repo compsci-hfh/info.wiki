@@ -1,4 +1,4 @@
 # HfH Static
 
-* [[Site Design]]
+* [[Style and Layout]]
 * [[Routes]]
