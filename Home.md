@@ -15,9 +15,12 @@ This site is built with the [Jekyll](http://jekyllrb.com/) static site generator
 # Routes
 
 * `/` - The landing page
+  * General information and exciting stuff
 * `/rules` - Competition rules and regulations
   * Should include a link to the history of the rules document
 * `/faq` - Frequently Asked Questions
+* `/about` - About Us
+  * `#people` - Short descriptions/bios of the organizing committee
 
 # Style
 
