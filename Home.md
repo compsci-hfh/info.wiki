@@ -1,4 +1,4 @@
-# Site Design
+# Info Site Design
 
 ## Why a separate static site?
 
