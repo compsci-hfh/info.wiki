@@ -11,3 +11,12 @@
 ## Why Jekyll?
 
 This site is built with the [Jekyll](http://jekyllrb.com/) static site generator. By writing official pages in Markdown and tracking them on GitHub, we can enable members of the HfH Organizing Committee to edit and track official documents without extensive knowledge of web design or version control. It also helps to keep site design consistent by letting Jekyll layout our pages instead of doing it by hand.
+
+# Routes
+
+* `/` - The landing page
+* `/rules` - Competition rules and regulations
+  * Should include a link to the history of the rules document
+* `/faq` - Frequently Asked Questions
+
+
