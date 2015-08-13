@@ -16,6 +16,7 @@ This site is built with the [Jekyll](http://jekyllrb.com/) static site generator
 
 * `/` - The landing page
   * General information and exciting stuff
+* `/dates` - Important dates
 * `/rules` - Competition rules and regulations
   * Should include a link to the history of the rules document
 * `/faq` - Frequently Asked Questions
