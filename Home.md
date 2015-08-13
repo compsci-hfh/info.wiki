@@ -19,4 +19,12 @@ This site is built with the [Jekyll](http://jekyllrb.com/) static site generator
   * Should include a link to the history of the rules document
 * `/faq` - Frequently Asked Questions
 
+# Style
 
+## General Design
+
+The site will use [Bootstrap](http://getbootstrap.com/) for sanity. It will use the [Sandstone Theme](https://bootswatch.com/sandstone/) by Bootswatch.
+
+* Nav bar at the top
+* [Sticky footer](http://ryanfait.com/sticky-footer/) at the bottom
+* Avoid a sidebar if possible
